@@ -1,547 +1,631 @@
-# 🚀 DSA Preparation Roadmap
-
-## 📊 Progress Tracker
-
-| Section                     | Topics | Status         |
-| --------------------------- | ------ | -------------- |
-| 1. Arrays & Strings         | 8      | ✅ Done        |
-| 2. Linked Lists             | 5      | ⬜ Not Started |
-| 3. Stacks                   | 4      | ⬜ Not Started |
-| 4. Queues                   | 4      | ⬜ Not Started |
-| 5. Recursion                | 3      | ⬜ Not Started |
-| 6. Sorting Algorithms       | 7      | ⬜ Not Started |
-| 7. Searching Algorithms     | 3      | ⬜ Not Started |
-| 8. Hashing                  | 3      | ⬜ Not Started |
-| 9. Trees                    | 8      | ⬜ Not Started |
-| 10. Heaps & Priority Queues | 4      | ⬜ Not Started |
-| 11. Graphs                  | 10     | ⬜ Not Started |
-| 12. Backtracking            | 3      | ⬜ Not Started |
-| 13. Greedy Algorithms       | 3      | ⬜ Not Started |
-| 14. Dynamic Programming     | 6      | ⬜ Not Started |
-| 15. Bit Manipulation        | 3      | ⬜ Not Started |
-| 16. Math & Number Theory    | 4      | ⬜ Not Started |
-| 17. String Algorithms       | 3      | ⬜ Not Started |
-
-> Update the **Status** column as you go: ⬜ Not Started → 🟡 In Progress → ✅ Done
-
----
-
-## 🏗️ 1. Arrays & Strings
-
-> **Folder:** `01_arrays_and_strings/`
-
-### 📦 Implementation — Build From Scratch
-
-Implement the core data structures and their operations. No tricks, no patterns — just understand how they work internally.
-
-- [✓] **Dynamic Array** — Build a resizable array from scratch
-  - Operations: `insert(index, value)`, `append(value)`, `delete(index)`, `get(index)`, `set(index, value)`, `size()`, `reverse()`, `traverse()`
-- [✓] **String as Char Array** — Implement basic string operations manually
-  - Operations: `reverse()`, `isPalindrome()`, `isAnagram(str1, str2)`, `concatenate()`, `substring(start, end)`
-- [✓] **Matrix (2D Array)** — Implement a 2D array with operations
-  - Operations: `insert(row, col, value)`, `get(row, col)`, `transpose()`, `rotate90()`, `spiralOrder()`
-
-### 🏋️ LeetCode Practice
+# DSA Together
+
+One roadmap, followed with a friend. Each person keeps their own copy and uses their own language. The tasks and the 11 PM deadline are the same for both.
+
+- This week's tasks and my points: [scoreboard.md](scoreboard.md)
+- Notes for the current topic: [01_arrays/README.md](01_arrays/README.md)
+
+## Every topic, in this order
 
-| #   | Problem                                        | Difficulty | Technique                 |
-| --- | ---------------------------------------------- | ---------- | ------------------------- |
-| 1   | Two Sum                                        | Easy       | Hashing / Two Pointers    |
-| 121 | Best Time to Buy and Sell Stock                | Easy       | Kadane's / Sliding Window |
-| 53  | Maximum Subarray                               | Medium     | Kadane's Algorithm        |
-| 3   | Longest Substring Without Repeating Characters | Medium     | Sliding Window            |
-| 238 | Product of Array Except Self                   | Medium     | Prefix Product            |
-| 49  | Group Anagrams                                 | Medium     | Hashing                   |
-| 75  | Sort Colors                                    | Medium     | Dutch National Flag       |
-| 11  | Container With Most Water                      | Medium     | Two Pointers              |
-| 42  | Trapping Rain Water                            | Hard       | Two Pointers / Stack      |
+1. **Learn** the ideas from one video or article. Do this on the same day as the first Implement task.
+2. **Implement** each item from scratch, one a day, without looking. Run it on a normal case, an empty case and a single-item case.
+3. **LeetCode**: solve the listed problems in order, one a day. Start only after the Implement list is done.
 
----
+Keep the code and notes for a topic in one folder, such as `01_arrays/`.
+
+## Every day
 
-## 🔗 2. Linked Lists
+1. Do today's task from the scoreboard.
+2. Add a line or two to the topic's notes.
+3. Send each other a screenshot before 11 PM.
+4. Fill in your points.
 
-> **Folder:** `02_linked_lists/`
-
-### 📦 Implementation — Build From Scratch
+Stuck for 30 minutes? Read the solution, close it, and write the code yourself. That still counts as done. Try the same one again on Sunday.
 
-- [ ] **Singly Linked List** — Build the node class and list from scratch
-  - Operations: `insertAtHead(value)`, `insertAtTail(value)`, `insertAt(index, value)`, `deleteAtHead()`, `deleteAtTail()`, `deleteAt(index)`, `search(value)`, `reverse()`, `traverse()`, `size()`
-- [ ] **Doubly Linked List** — Build with prev + next pointers
-  - Operations: Same as above + `traverseBackward()`
-- [ ] **Circular Linked List** — Singly & Doubly circular variants
-  - Operations: Same as singly/doubly but with circular traversal logic
+## Every Sunday
 
-### 🏋️ LeetCode Practice
+1. Redo one thing from this week from memory. This is Sunday's task.
+2. Total your points and compare with your friend.
+3. Copy the next six tasks from the roadmap into both scoreboards.
 
-| #   | Problem                          | Difficulty | Technique                      |
-| --- | -------------------------------- | ---------- | ------------------------------ |
-| 206 | Reverse Linked List              | Easy       | Iterative / Recursive reversal |
-| 21  | Merge Two Sorted Lists           | Easy       | Two Pointers                   |
-| 141 | Linked List Cycle                | Easy       | Fast & Slow Pointers           |
-| 19  | Remove Nth Node From End of List | Medium     | Two Pointers                   |
-| 143 | Reorder List                     | Medium     | Fast/Slow + Reverse + Merge    |
-| 146 | LRU Cache                        | Medium     | DLL + HashMap                  |
-| 23  | Merge k Sorted Lists             | Hard       | Divide & Conquer / Heap        |
+## Points
 
----
+| What | Points |
+| --- | --- |
+| Today's task done, screenshot sent before 11 PM | +5 |
+| Today's task missed | -5 |
+| Extra easy problem | +1 |
+| Extra medium problem, or an optional Implement item | +2 |
+| Extra hard problem | +4 |
 
-## 🥞 3. Stacks
+- Extras count only after today's task is done, only if you solved them yourself, and at most 3 a day.
+- Extras come from the current topic or one already finished.
+- Each person gets 2 freeze days a month. Tell the other person beforehand. A freeze day scores 0 and keeps the streak.
+- The streak is shared. It grows only on days when both of you finish.
+- Every four weeks, the person with fewer points throws the party. Then points go back to 0.
 
-> **Folder:** `03_stacks/`
+## Roadmap
 
-### 📦 Implementation — Build From Scratch
+19 topics, 63 things to implement and 107 LeetCode problems.
 
-- [ ] **Stack (Array-based)** — Build using a simple array/list
-  - Operations: `push(value)`, `pop()`, `peek()`, `isEmpty()`, `size()`
-- [ ] **Stack (Linked List-based)** — Build using a singly linked list
-  - Operations: Same as above
-- [ ] **Min Stack** — Stack that also tracks the minimum element in O(1)
-  - Operations: `push(value)`, `pop()`, `peek()`, `getMin()`
+| # | Topic | Implement | LeetCode |
+| --- | --- | --- | --- |
+| 1 | Arrays, Strings & Matrix | 4 | 8 |
+| 2 | Recursion | 3 | 3 |
+| 3 | Sorting | 5 | 5 |
+| 4 | Hashing | 2 | 6 |
+| 5 | Two Pointers | 2 | 6 |
+| 6 | Sliding Window | 1 | 5 |
+| 7 | Searching | 2 | 6 |
+| 8 | Linked Lists | 4 | 7 |
+| 9 | Stacks & Queues | 5 | 6 |
+| 10 | Trees & BST | 5 | 9 |
+| 11 | Heaps | 3 | 5 |
+| 12 | Backtracking | 2 | 5 |
+| 13 | Graphs 1: Traversal | 5 | 7 |
+| 14 | Graphs 2: Shortest Path & MST | 6 | 5 |
+| 15 | Greedy & Intervals | 2 | 6 |
+| 16 | Dynamic Programming | 6 | 9 |
+| 17 | Tries | 1 | 2 |
+| 18 | Bits & Math | 2 | 4 |
+| 19 | Advanced: String Matching & Range Queries | 3 | 3 |
 
-### 🏋️ LeetCode Practice
+### 1. Arrays, Strings & Matrix
 
-| #   | Problem                          | Difficulty | Technique             |
-| --- | -------------------------------- | ---------- | --------------------- |
-| 20  | Valid Parentheses                | Easy       | Parenthesis matching  |
-| 155 | Min Stack                        | Medium     | Auxiliary stack       |
-| 150 | Evaluate Reverse Polish Notation | Medium     | Expression evaluation |
-| 739 | Daily Temperatures               | Medium     | Monotonic Stack       |
-| 496 | Next Greater Element I           | Easy       | Monotonic Stack       |
-| 84  | Largest Rectangle in Histogram   | Hard       | Monotonic Stack       |
+**Step 1: Learn**
 
----
+- Big-O: O(1), O(log n), O(n), O(n log n), O(n²)
+- How arrays sit in memory, and why inserting at the front is slow
+- Changing an array in place, prefix sums
+- Python / Java: `list` / `ArrayList`, `StringBuilder`
 
-## 📬 4. Queues
+**Step 2: Implement**
 
-> **Folder:** `04_queues/`
+- [ ] Dynamic array, part 1: append, get, set, resize by doubling
+- [ ] Dynamic array, part 2: insert, delete, reverse
+- [ ] Matrix: transpose, rotate 90°, spiral order
+- [ ] Strings without built-ins: reverse, palindrome check, anagram check
+- [ ] Prefix sum array: sum of any range in O(1) (optional)
 
-### 📦 Implementation — Build From Scratch
+**Step 3: LeetCode**
 
-- [ ] **Simple Queue (Array-based)** — Build with front/rear pointers
-  - Operations: `enqueue(value)`, `dequeue()`, `front()`, `rear()`, `isEmpty()`, `size()`
-- [ ] **Simple Queue (Linked List-based)** — Build using linked list nodes
-  - Operations: Same as above
-- [ ] **Circular Queue** — Fixed-size queue with wraparound
-  - Operations: Same as above + handle full/empty conditions
-- [ ] **Deque (Double-Ended Queue)** — Build from scratch
-  - Operations: `insertFront(value)`, `insertRear(value)`, `deleteFront()`, `deleteRear()`, `getFront()`, `getRear()`
+- [ ] [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) · Easy
+- [ ] [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) · Easy
+- [ ] [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) · Easy
+- [ ] [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · Easy
+- [ ] [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) · Medium
+- [ ] [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) · Medium
+- [ ] [48. Rotate Image](https://leetcode.com/problems/rotate-image/) · Medium
+- [ ] [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) · Medium
 
-### 🏋️ LeetCode Practice
+Extras for bonus points:
 
-| #   | Problem                      | Difficulty | Technique       |
-| --- | ---------------------------- | ---------- | --------------- |
-| 225 | Implement Stack using Queues | Easy       | Design          |
-| 232 | Implement Queue using Stacks | Easy       | Design          |
-| 622 | Design Circular Queue        | Medium     | Design          |
-| 641 | Design Circular Deque        | Medium     | Design          |
-| 239 | Sliding Window Maximum       | Hard       | Monotonic Deque |
+- [ ] [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) · Easy
+- [ ] [189. Rotate Array](https://leetcode.com/problems/rotate-array/) · Medium
+- [ ] [41. First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · Hard
 
----
+### 2. Recursion
 
-## 🔄 5. Recursion
+**Step 1: Learn**
 
-> **Folder:** `05_recursion/`
+- Base case and recursive case
+- The call stack, and what a stack overflow is
+- Counting the calls to find the time complexity
+- Python / Java: Recursion limit about 1000 / `StackOverflowError`
 
-### 📦 Implementation — Build From Scratch
+**Step 2: Implement**
 
-Implement these recursive algorithms to understand how recursion works — base case, recursive case, call stack.
+- [ ] Factorial, sum of digits, Fibonacci
+- [ ] Reverse an array and check a palindrome, without loops
+- [ ] Fast power: xⁿ in O(log n)
 
-- [ ] **Basic Recursion** — Implement from scratch
-  - `factorial(n)`, `fibonacci(n)`, `power(base, exp)`, `sumOfDigits(n)`
-- [ ] **Recursion on Arrays** — Implement using recursion only (no loops)
-  - `sum(arr)`, `reverse(arr)`, `isSorted(arr)`, `findMax(arr)`
-- [ ] **Recursion on Strings** — Implement using recursion only
-  - `isPalindrome(str)`, `reverseString(str)`, `countOccurrences(str, char)`
+**Step 3: LeetCode**
 
-### 🏋️ LeetCode Practice
+- [ ] [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) · Easy
+- [ ] [231. Power of Two](https://leetcode.com/problems/power-of-two/) · Easy
+- [ ] [50. Pow(x, n)](https://leetcode.com/problems/powx-n/) · Medium
 
-| #   | Problem                | Difficulty | Technique               |
-| --- | ---------------------- | ---------- | ----------------------- |
-| 509 | Fibonacci Number       | Easy       | Basic recursion         |
-| 50  | Pow(x, n)              | Medium     | Divide & Conquer        |
-| 78  | Subsets                | Medium     | Subset generation       |
-| 779 | K-th Symbol in Grammar | Medium     | Pattern-based recursion |
-| 22  | Generate Parentheses   | Medium     | Backtracking recursion  |
+Extras for bonus points:
 
----
+- [ ] [779. K-th Symbol in Grammar](https://leetcode.com/problems/k-th-symbol-in-grammar/) · Medium
 
-## 📶 6. Sorting Algorithms
+### 3. Sorting
 
-> **Folder:** `06_sorting/`
+**Step 1: Learn**
 
-### 📦 Implementation — Build From Scratch
+- Stable vs unstable, in place vs extra memory
+- Best, average and worst case of each sort
+- Why comparison sorting cannot beat O(n log n)
+- Python / Java: `sorted(key=...)` / `Arrays.sort`, `Comparator`
 
-Implement each sorting algorithm from scratch. Understand the time/space complexity and when to use each.
+**Step 2: Implement**
 
-- [ ] **Bubble Sort** — Implement with optimization (early stop if no swaps)
-- [ ] **Selection Sort** — Find min and swap to front
-- [ ] **Insertion Sort** — Insert each element into its correct position
-- [ ] **Merge Sort** — Divide, sort, merge (recursive)
-- [ ] **Quick Sort** — Partition around pivot (recursive)
-- [ ] **Counting Sort** — Non-comparison based, integer keys
-- [ ] **Radix Sort** — Digit-by-digit using Counting Sort as subroutine
+- [ ] Bubble sort with early stop, and selection sort: O(n²)
+- [ ] Insertion sort: O(n²), fast on nearly sorted input
+- [ ] Merge sort: O(n log n), stable, needs O(n) extra memory
+- [ ] Quick sort with a random pivot: O(n log n) average, O(n²) worst
+- [ ] Counting sort: O(n + k), for small whole numbers
+- [ ] Radix sort: digit by digit, using counting sort (optional)
 
-### 🏋️ LeetCode Practice
+**Step 3: LeetCode**
 
-| #   | Problem                         | Difficulty | Technique                 |
-| --- | ------------------------------- | ---------- | ------------------------- |
-| 912 | Sort an Array                   | Medium     | Merge/Quick Sort          |
-| 75  | Sort Colors                     | Medium     | Dutch National Flag       |
-| 148 | Sort List                       | Medium     | Merge Sort on Linked List |
-| 56  | Merge Intervals                 | Medium     | Sort + Merge              |
-| 179 | Largest Number                  | Medium     | Custom Comparator         |
-| 215 | Kth Largest Element in an Array | Medium     | Quick Select              |
+- [ ] [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) · Easy
+- [ ] [912. Sort an Array](https://leetcode.com/problems/sort-an-array/) · Medium
+- [ ] [75. Sort Colors](https://leetcode.com/problems/sort-colors/) · Medium
+- [ ] [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) · Medium
+- [ ] [179. Largest Number](https://leetcode.com/problems/largest-number/) · Medium
 
----
+Extras for bonus points:
 
-## 🔍 7. Searching Algorithms
+- [ ] [1122. Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) · Easy
+- [ ] [493. Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) · Hard
 
-> **Folder:** `07_searching/`
+### 4. Hashing
 
-### 📦 Implementation — Build From Scratch
+**Step 1: Learn**
 
-- [ ] **Linear Search** — Implement on arrays and linked lists
-  - `search(arr, target)` → returns index or -1
-- [ ] **Binary Search** — Implement iterative & recursive versions
-  - `binarySearch(arr, target)`, `lowerBound(arr, target)`, `upperBound(arr, target)`
+- Hash functions, collisions, load factor
+- Why lookup is O(1) on average but O(n) at worst
+- Counting frequencies, remembering what you have seen
+- Python / Java: `dict`, `set` / `HashMap`, `HashSet`
 
-### 🏋️ LeetCode Practice
+**Step 2: Implement**
 
-| #   | Problem                                                 | Difficulty | Technique         |
-| --- | ------------------------------------------------------- | ---------- | ----------------- |
-| 704 | Binary Search                                           | Easy       | Standard BS       |
-| 35  | Search Insert Position                                  | Easy       | Lower Bound       |
-| 33  | Search in Rotated Sorted Array                          | Medium     | Modified BS       |
-| 34  | Find First and Last Position of Element in Sorted Array | Medium     | Lower/Upper Bound |
-| 875 | Koko Eating Bananas                                     | Medium     | BS on Answer      |
-| 74  | Search a 2D Matrix                                      | Medium     | BS on 2D          |
-| 4   | Median of Two Sorted Arrays                             | Hard       | BS on Answer      |
+- [ ] Hash map with chaining: put, get, remove, resize
+- [ ] Hash set
+- [ ] Hash map with open addressing (linear probing) (optional)
 
----
+**Step 3: LeetCode**
 
-## #️⃣ 8. Hashing
+- [ ] [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) · Easy
+- [ ] [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) · Easy
+- [ ] [1. Two Sum](https://leetcode.com/problems/two-sum/) · Easy
+- [ ] [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) · Medium
+- [ ] [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) · Medium
+- [ ] [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) · Medium
 
-> **Folder:** `08_hashing/`
+Extras for bonus points:
 
-### 📦 Implementation — Build From Scratch
+- [ ] [383. Ransom Note](https://leetcode.com/problems/ransom-note/) · Easy
+- [ ] [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) · Medium
 
-- [ ] **Hash Map** — Build from scratch with an array of buckets
-  - Collision handling: Chaining (linked list) & Open Addressing (linear probing)
-  - Operations: `put(key, value)`, `get(key)`, `remove(key)`, `containsKey(key)`, `size()`, `resize()`
-- [ ] **Hash Set** — Build from scratch (Hash Map where value is always `true`)
-  - Operations: `add(value)`, `remove(value)`, `contains(value)`, `size()`
+### 5. Two Pointers
 
-### 🏋️ LeetCode Practice
+**Step 1: Learn**
 
-| #   | Problem                      | Difficulty | Technique              |
-| --- | ---------------------------- | ---------- | ---------------------- |
-| 217 | Contains Duplicate           | Easy       | Hash Set               |
-| 242 | Valid Anagram                | Easy       | Frequency Count        |
-| 1   | Two Sum                      | Easy       | Hash Map Lookup        |
-| 49  | Group Anagrams               | Medium     | Hashing + Sorting      |
-| 347 | Top K Frequent Elements      | Medium     | Frequency Count + Heap |
-| 128 | Longest Consecutive Sequence | Medium     | Hash Set               |
-| 560 | Subarray Sum Equals K        | Medium     | Prefix Sum + Hash Map  |
+- Moving inward from both ends
+- A slow writer and a fast reader
+- Why sorted input helps
+- Python / Java: Two index variables in both languages
 
----
+**Step 2: Implement**
 
-## 🌳 9. Trees
+- [ ] Pair with a given sum in a sorted array
+- [ ] Remove duplicates from a sorted array in place
 
-> **Folder:** `09_trees/`
+**Step 3: LeetCode**
 
-### 📦 Implementation — Build From Scratch
+- [ ] [344. Reverse String](https://leetcode.com/problems/reverse-string/) · Easy
+- [ ] [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) · Easy
+- [ ] [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) · Easy
+- [ ] [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) · Medium
+- [ ] [15. 3Sum](https://leetcode.com/problems/3sum/) · Medium
+- [ ] [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) · Medium
 
-- [ ] **Binary Tree** — Build the Node class and tree structure
-  - Operations: `insert(value)`, `delete(value)`, `search(value)`, `height()`, `size()`, `countLeaves()`
-- [ ] **Tree Traversals** — Implement all four traversals
-  - `preOrder()`, `inOrder()`, `postOrder()` — both Recursive & Iterative
-  - `levelOrder()` — using a queue (BFS)
-- [ ] **Binary Search Tree (BST)** — Build with BST property maintained
-  - Operations: `insert(value)`, `delete(value)`, `search(value)`, `findMin()`, `findMax()`, `inOrderSuccessor()`, `isValidBST()`
-- [ ] **Trie (Prefix Tree)** — Build the TrieNode class and Trie
-  - Operations: `insert(word)`, `search(word)`, `startsWith(prefix)`, `delete(word)`
-- [ ] **Segment Tree** — Build for range queries
-  - Operations: `build(arr)`, `query(left, right)`, `update(index, value)`
+Extras for bonus points:
 
-### 🏋️ LeetCode Practice
+- [ ] [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) · Easy
+- [ ] [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) · Hard
 
-| #   | Problem                                 | Difficulty | Technique           |
-| --- | --------------------------------------- | ---------- | ------------------- |
-| 104 | Maximum Depth of Binary Tree            | Easy       | DFS                 |
-| 226 | Invert Binary Tree                      | Easy       | DFS / BFS           |
-| 100 | Same Tree                               | Easy       | DFS                 |
-| 543 | Diameter of Binary Tree                 | Easy       | DFS + height        |
-| 102 | Binary Tree Level Order Traversal       | Medium     | BFS                 |
-| 98  | Validate Binary Search Tree             | Medium     | Inorder / DFS       |
-| 230 | Kth Smallest Element in a BST           | Medium     | Inorder traversal   |
-| 208 | Implement Trie (Prefix Tree)            | Medium     | Trie                |
-| 236 | Lowest Common Ancestor of a Binary Tree | Medium     | LCA                 |
-| 124 | Binary Tree Maximum Path Sum            | Hard       | DFS + Path tracking |
+### 6. Sliding Window
 
----
+**Step 1: Learn**
 
-## ⛰️ 10. Heaps & Priority Queues
+- Fixed-size windows
+- Windows that grow and shrink
+- Keeping counts inside the window
+- Python / Java: `dict` / `HashMap` for window counts
 
-> **Folder:** `10_heaps/`
+**Step 2: Implement**
 
-### 📦 Implementation — Build From Scratch
+- [ ] Largest sum of k elements in a row: first O(n·k), then O(n)
 
-- [ ] **Min Heap** — Build from scratch using an array
-  - Operations: `insert(value)`, `extractMin()`, `peek()`, `heapifyUp()`, `heapifyDown()`, `size()`, `buildHeap(arr)`
-- [ ] **Max Heap** — Build from scratch using an array
-  - Operations: Same as Min Heap but max-oriented
-- [ ] **Heap Sort** — Implement using a Max Heap
-  - `heapSort(arr)` — in-place sorting
+**Step 3: LeetCode**
 
-### 🏋️ LeetCode Practice
+- [ ] [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) · Easy
+- [ ] [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · Medium
+- [ ] [209. Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) · Medium
+- [ ] [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/) · Medium
+- [ ] [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) · Medium
 
-| #   | Problem                         | Difficulty | Technique           |
-| --- | ------------------------------- | ---------- | ------------------- |
-| 703 | Kth Largest Element in a Stream | Easy       | Min Heap of size K  |
-| 215 | Kth Largest Element in an Array | Medium     | Quick Select / Heap |
-| 347 | Top K Frequent Elements         | Medium     | Heap + Frequency    |
-| 373 | Find K Pairs with Smallest Sums | Medium     | Min Heap            |
-| 295 | Find Median from Data Stream    | Hard       | Two Heaps           |
+Extras for bonus points:
 
----
+- [ ] [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) · Medium
+- [ ] [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) · Hard
 
-## 🕸️ 11. Graphs
+### 7. Searching
 
-> **Folder:** `11_graphs/`
+**Step 1: Learn**
 
-### 📦 Implementation — Build From Scratch
+- Linear search vs binary search
+- Lower bound and upper bound
+- Binary search on the answer
+- Python / Java: `bisect` / `Arrays.binarySearch`
 
-- [ ] **Graph Representation** — Build both from scratch
-  - Adjacency Matrix: `addEdge(u, v)`, `removeEdge(u, v)`, `hasEdge(u, v)`, `getNeighbors(u)`
-  - Adjacency List: Same operations using dictionary/list of lists
-- [ ] **BFS (Breadth-First Search)** — Implement on the graph
-  - `bfs(startNode)` — using a queue, track visited
-- [ ] **DFS (Depth-First Search)** — Implement iterative & recursive
-  - `dfs(startNode)` — using a stack / recursion, track visited
-- [ ] **Disjoint Set Union (Union-Find)** — Build from scratch
-  - Operations: `find(x)`, `union(x, y)`, `isConnected(x, y)` — with rank & path compression
+**Step 2: Implement**
 
-### 🏋️ LeetCode Practice
+- [ ] Linear search, then binary search with a loop and with recursion
+- [ ] Lower bound and upper bound
 
-| #   | Problem                         | Difficulty | Technique                          |
-| --- | ------------------------------- | ---------- | ---------------------------------- |
-| 200 | Number of Islands               | Medium     | DFS / BFS                          |
-| 133 | Clone Graph                     | Medium     | BFS / DFS                          |
-| 207 | Course Schedule                 | Medium     | Topological Sort / Cycle Detection |
-| 210 | Course Schedule II              | Medium     | Topological Sort                   |
-| 994 | Rotting Oranges                 | Medium     | Multi-source BFS                   |
-| 743 | Network Delay Time              | Medium     | Dijkstra's                         |
-| 323 | Number of Connected Components  | Medium     | Union-Find / DFS                   |
-| 127 | Word Ladder                     | Hard       | BFS                                |
-| 269 | Alien Dictionary                | Hard       | Topological Sort                   |
-| 787 | Cheapest Flights Within K Stops | Medium     | Bellman-Ford / BFS                 |
+**Step 3: LeetCode**
 
----
+- [ ] [704. Binary Search](https://leetcode.com/problems/binary-search/) · Easy
+- [ ] [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) · Easy
+- [ ] [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) · Medium
+- [ ] [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) · Medium
+- [ ] [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) · Medium
+- [ ] [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) · Medium
 
-## 🔙 12. Backtracking
+Extras for bonus points:
 
-> **Folder:** `12_backtracking/`
+- [ ] [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) · Medium
+- [ ] [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) · Hard
 
-### 📦 Implementation — Build From Scratch
+### 8. Linked Lists
 
-Implement the backtracking template and these classic algorithms:
+**Step 1: Learn**
 
-- [ ] **Backtracking Template** — Understand the choose → explore → unchoose pattern
-  - `generateSubsets(arr)` — all subsets of an array
-  - `generatePermutations(arr)` — all permutations of an array
-  - `generateCombinations(arr, k)` — all combinations of size k
+- Nodes and references, linked list vs array
+- Dummy head
+- Fast and slow pointers
+- Python / Java: Your own `Node` class in both languages
 
-### 🏋️ LeetCode Practice
+**Step 2: Implement**
 
-| #   | Problem         | Difficulty | Technique               |
-| --- | --------------- | ---------- | ----------------------- |
-| 78  | Subsets         | Medium     | Subset generation       |
-| 46  | Permutations    | Medium     | Permutation generation  |
-| 39  | Combination Sum | Medium     | Combination + pruning   |
-| 79  | Word Search     | Medium     | Grid backtracking       |
-| 51  | N-Queens        | Hard       | Constraint backtracking |
-| 37  | Sudoku Solver   | Hard       | Constraint backtracking |
+- [ ] Singly linked list, part 1: insert at head, tail and index, traverse
+- [ ] Singly linked list, part 2: delete, search, reverse
+- [ ] Doubly linked list: insert, delete, traverse both ways
+- [ ] Circular linked list: insert, delete, traverse once around
 
----
+**Step 3: LeetCode**
 
-## 💰 13. Greedy Algorithms
+- [ ] [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) · Easy
+- [ ] [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) · Easy
+- [ ] [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) · Easy
+- [ ] [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) · Easy
+- [ ] [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) · Medium
+- [ ] [143. Reorder List](https://leetcode.com/problems/reorder-list/) · Medium
+- [ ] [146. LRU Cache](https://leetcode.com/problems/lru-cache/) · Medium
 
-> **Folder:** `13_greedy/`
+Extras for bonus points:
 
-### 📦 Implementation — Build From Scratch
+- [ ] [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) · Medium
+- [ ] [148. Sort List](https://leetcode.com/problems/sort-list/) · Medium
+- [ ] [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) · Hard
 
-Implement these classic greedy algorithms from scratch:
+### 9. Stacks & Queues
 
-- [ ] **Activity Selection / Interval Scheduling** — Select maximum non-overlapping intervals
-- [ ] **Fractional Knapsack** — Greedy by value/weight ratio
-- [ ] **Huffman Encoding** — Build a Huffman tree and encode/decode strings
+**Step 1: Learn**
 
-### 🏋️ LeetCode Practice
+- Last in first out vs first in first out
+- Why a circular queue reuses space
+- Monotonic stack and monotonic deque
+- Python / Java: `list`, `deque` / `ArrayDeque`
 
-| #   | Problem                   | Difficulty | Technique             |
-| --- | ------------------------- | ---------- | --------------------- |
-| 55  | Jump Game                 | Medium     | Greedy forward scan   |
-| 45  | Jump Game II              | Medium     | Greedy BFS-like       |
-| 435 | Non-overlapping Intervals | Medium     | Interval scheduling   |
-| 763 | Partition Labels          | Medium     | Greedy + Two Pointers |
-| 134 | Gas Station               | Medium     | Greedy accumulation   |
+**Step 2: Implement**
 
----
+- [ ] Stack on an array, and stack on a linked list
+- [ ] Queue on a linked list
+- [ ] Circular queue on a fixed-size array
+- [ ] Deque: add and remove at both ends
+- [ ] Next greater element with a monotonic stack
 
-## 🧠 14. Dynamic Programming
+**Step 3: LeetCode**
 
-> **Folder:** `14_dynamic_programming/`
+- [ ] [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) · Easy
+- [ ] [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) · Easy
+- [ ] [155. Min Stack](https://leetcode.com/problems/min-stack/) · Medium
+- [ ] [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) · Medium
+- [ ] [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) · Medium
+- [ ] [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) · Medium
 
-### 📦 Implementation — Build From Scratch
+Extras for bonus points:
 
-Implement these classic DP algorithms. For each, write both **top-down (memoization)** and **bottom-up (tabulation)** versions.
+- [ ] [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) · Easy
+- [ ] [641. Design Circular Deque](https://leetcode.com/problems/design-circular-deque/) · Medium
+- [ ] [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) · Hard
+- [ ] [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) · Hard
 
-- [ ] **Fibonacci** — top-down with memo, bottom-up with table, space-optimized
-- [ ] **0/1 Knapsack** — given weights and values, maximize value within capacity
-- [ ] **Longest Common Subsequence (LCS)** — 2D DP on two strings
-- [ ] **Longest Increasing Subsequence (LIS)** — 1D DP + binary search optimization
-- [ ] **Coin Change** — unbounded knapsack variant, minimum coins to make amount
-- [ ] **Edit Distance** — 2D DP on two strings, min operations to convert
+### 10. Trees & BST
 
-### 🏋️ LeetCode Practice
+**Step 1: Learn**
 
-| #    | Problem                        | Difficulty | Technique          |
-| ---- | ------------------------------ | ---------- | ------------------ |
-| 70   | Climbing Stairs                | Easy       | 1D DP              |
-| 198  | House Robber                   | Medium     | 1D DP              |
-| 322  | Coin Change                    | Medium     | Unbounded Knapsack |
-| 300  | Longest Increasing Subsequence | Medium     | LIS                |
-| 1143 | Longest Common Subsequence     | Medium     | 2D DP              |
-| 62   | Unique Paths                   | Medium     | 2D Grid DP         |
-| 72   | Edit Distance                  | Medium     | 2D String DP       |
-| 152  | Maximum Product Subarray       | Medium     | Modified Kadane's  |
-| 10   | Regular Expression Matching    | Hard       | 2D DP              |
-| 312  | Burst Balloons                 | Hard       | Interval DP        |
+- Root, leaf, height, depth; full, complete and balanced trees
+- Depth-first: preorder, inorder, postorder. Breadth-first: level order
+- The BST ordering rule, and why balance matters
+- Python / Java: Your own `TreeNode` class / also `TreeMap` in Java
 
----
+**Step 2: Implement**
 
-## 🔢 15. Bit Manipulation
+- [ ] Binary tree with recursive preorder, inorder and postorder
+- [ ] The same three traversals with a stack
+- [ ] Level order traversal with a queue, plus height and size
+- [ ] BST: insert, search, min, max
+- [ ] BST: delete (no child, one child, two children)
+- [ ] AVL tree: rotations and balanced insert (optional)
 
-> **Folder:** `15_bit_manipulation/`
+**Step 3: LeetCode**
 
-### 📦 Implementation — Build From Scratch
+- [ ] [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) · Easy
+- [ ] [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) · Easy
+- [ ] [100. Same Tree](https://leetcode.com/problems/same-tree/) · Easy
+- [ ] [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) · Easy
+- [ ] [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) · Medium
+- [ ] [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) · Medium
+- [ ] [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · Medium
+- [ ] [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · Medium
+- [ ] [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) · Medium
 
-Implement these bitwise operations and utilities:
+Extras for bonus points:
 
-- [ ] **Bitwise Operators** — Understand AND, OR, XOR, NOT, Left Shift, Right Shift
-- [ ] **Common Bit Tricks** — Implement as utility functions
-  - `isEven(n)`, `isPowerOfTwo(n)`, `countSetBits(n)`, `getBit(n, i)`, `setBit(n, i)`, `clearBit(n, i)`, `toggleBit(n, i)`
+- [ ] [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) · Easy
+- [ ] [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) · Medium
+- [ ] [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · Hard
+- [ ] [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) · Hard
 
-### 🏋️ LeetCode Practice
-
-| #   | Problem                      | Difficulty | Technique      |
-| --- | ---------------------------- | ---------- | -------------- |
-| 136 | Single Number                | Easy       | XOR trick      |
-| 191 | Number of 1 Bits             | Easy       | Count set bits |
-| 338 | Counting Bits                | Easy       | DP + Bit       |
-| 268 | Missing Number               | Easy       | XOR / Math     |
-| 371 | Sum of Two Integers          | Medium     | Bit addition   |
-| 201 | Bitwise AND of Numbers Range | Medium     | Bit shifting   |
+### 11. Heaps
 
----
+**Step 1: Learn**
 
-## ➗ 16. Math & Number Theory
+- A complete tree stored in an array
+- Sift up and sift down
+- Top-k problems, and why building a heap is O(n)
+- Python / Java: `heapq` / `PriorityQueue`
 
-> **Folder:** `16_math/`
+**Step 2: Implement**
 
-### 📦 Implementation — Build From Scratch
+- [ ] Min heap: push, pop, peek
+- [ ] Max heap, and building a heap from an array in O(n)
+- [ ] Heap sort: O(n log n), in place
 
-- [ ] **Sieve of Eratosthenes** — Generate all primes up to N
-  - `sieve(n)` → returns list of primes
-- [ ] **GCD / LCM** — Euclidean Algorithm
-  - `gcd(a, b)`, `lcm(a, b)`
-- [ ] **Modular Exponentiation** — Fast power with modulo
-  - `modPow(base, exp, mod)`
-- [ ] **Combinatorics** — Compute nCr and nPr
-  - `nCr(n, r)`, `nPr(n, r)` — using DP / Pascal's Triangle
+**Step 3: LeetCode**
 
-### 🏋️ LeetCode Practice
+- [ ] [703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) · Easy
+- [ ] [1046. Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) · Easy
+- [ ] [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) · Medium
+- [ ] [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) · Medium
+- [ ] [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) · Medium
 
-| #   | Problem                   | Difficulty | Technique                |
-| --- | ------------------------- | ---------- | ------------------------ |
-| 204 | Count Primes              | Medium     | Sieve of Eratosthenes    |
-| 50  | Pow(x, n)                 | Medium     | Fast Exponentiation      |
-| 7   | Reverse Integer           | Medium     | Math / Overflow handling |
-| 9   | Palindrome Number         | Easy       | Math                     |
-| 172 | Factorial Trailing Zeroes | Medium     | Math / Prime factors     |
+Extras for bonus points:
 
----
+- [ ] [373. Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) · Medium
+- [ ] [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) · Hard
 
-## 🔤 17. String Algorithms
+### 12. Backtracking
 
-> **Folder:** `17_string_algorithms/`
+**Step 1: Learn**
 
-### 📦 Implementation — Build From Scratch
+- Choose, explore, undo
+- Drawing the decision tree
+- Pruning branches early
+- Python / Java: `list` / `ArrayList`, copying the path before saving it
 
-- [ ] **KMP (Knuth-Morris-Pratt)** — Pattern matching algorithm
-  - Build the LPS (Longest Prefix Suffix) array, then search
-  - `buildLPS(pattern)`, `kmpSearch(text, pattern)`
-- [ ] **Rabin-Karp** — Rolling hash-based pattern matching
-  - `rabinKarp(text, pattern)` — using polynomial rolling hash
-- [ ] **Z-Algorithm** — Z-array based pattern matching
-  - `buildZArray(str)`, `zSearch(text, pattern)`
+**Step 2: Implement**
 
-### 🏋️ LeetCode Practice
+- [ ] All subsets and all combinations of size k
+- [ ] All permutations
 
-| #   | Problem                                            | Difficulty | Technique                 |
-| --- | -------------------------------------------------- | ---------- | ------------------------- |
-| 28  | Find the Index of the First Occurrence in a String | Easy       | KMP / Rabin-Karp          |
-| 5   | Longest Palindromic Substring                      | Medium     | Expand around center / DP |
-| 647 | Palindromic Substrings                             | Medium     | Expand around center      |
-| 76  | Minimum Window Substring                           | Hard       | Sliding Window            |
-| 438 | Find All Anagrams in a String                      | Medium     | Sliding Window            |
+**Step 3: LeetCode**
 
----
+- [ ] [78. Subsets](https://leetcode.com/problems/subsets/) · Medium
+- [ ] [46. Permutations](https://leetcode.com/problems/permutations/) · Medium
+- [ ] [39. Combination Sum](https://leetcode.com/problems/combination-sum/) · Medium
+- [ ] [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) · Medium
+- [ ] [79. Word Search](https://leetcode.com/problems/word-search/) · Medium
 
-## 📂 Folder Structure
+Extras for bonus points:
 
-```
-DSA/
-├── readme.md
-├── 01_arrays_and_strings/
-│   ├── implementation/
-│   │   ├── dynamic_array.py
-│   │   ├── string_operations.py
-│   │   └── matrix_operations.py
-│   └── leetcode/
-│       ├── two_sum.py
-│       └── ...
-├── 02_linked_lists/
-│   ├── implementation/
-│   │   ├── singly_linked_list.py
-│   │   ├── doubly_linked_list.py
-│   │   └── circular_linked_list.py
-│   └── leetcode/
-│       └── ...
-├── 03_stacks/
-│   ├── implementation/
-│   │   ├── stack_array.py
-│   │   ├── stack_linkedlist.py
-│   │   └── min_stack.py
-│   └── leetcode/
-│       └── ...
-├── 04_queues/
-│   ├── implementation/
-│   │   ├── queue_array.py
-│   │   ├── queue_linkedlist.py
-│   │   ├── circular_queue.py
-│   │   └── deque.py
-│   └── leetcode/
-│       └── ...
-├── ...
-```
+- [ ] [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) · Medium
+- [ ] [51. N-Queens](https://leetcode.com/problems/n-queens/) · Hard
+- [ ] [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) · Hard
 
-> Each folder has an **`implementation/`** subfolder for building data structures from scratch + a **`leetcode/`** subfolder for technique-based problem solving.
+### 13. Graphs 1: Traversal
 
----
+**Step 1: Learn**
 
-## 📌 How to Use This Plan
+- Directed, undirected and weighted graphs
+- Adjacency matrix vs adjacency list
+- BFS for fewest edges, DFS for exploring, topological order for dependencies
+- Python / Java: `dict` of lists / `Map<Integer, List<Integer>>`
 
-1. **Start with 📦 Implementation** — For each section, FIRST build the data structure / algorithm from scratch. Understand the internals, operations, and time/space complexity.
-2. **Then move to 🏋️ LeetCode Practice** — Learn the techniques listed and solve the problems. The techniques are patterns that USE the data structure you just built.
-3. **Check off items** as you complete them.
-4. **Don't skip implementation** — If you can't build a stack from scratch, you won't truly understand why monotonic stack works. Implementation first, patterns second.
+**Step 2: Implement**
+
+- [ ] Graph as an adjacency matrix and as an adjacency list
+- [ ] BFS, and shortest path when all edges are equal
+- [ ] DFS with recursion and with a stack
+- [ ] Cycle detection in undirected and directed graphs
+- [ ] Topological sort (Kahn's algorithm)
+
+**Step 3: LeetCode**
+
+- [ ] [733. Flood Fill](https://leetcode.com/problems/flood-fill/) · Easy
+- [ ] [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) · Medium
+- [ ] [133. Clone Graph](https://leetcode.com/problems/clone-graph/) · Medium
+- [ ] [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) · Medium
+- [ ] [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) · Medium
+- [ ] [207. Course Schedule](https://leetcode.com/problems/course-schedule/) · Medium
+- [ ] [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) · Medium
+
+Extras for bonus points:
+
+- [ ] [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) · Medium
+- [ ] [785. Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) · Medium
+- [ ] [127. Word Ladder](https://leetcode.com/problems/word-ladder/) · Hard
+
+### 14. Graphs 2: Shortest Path & MST
+
+**Step 1: Learn**
+
+- Shortest path: one start or all pairs, with or without negative edges
+- Minimum spanning tree (MST): the cheapest way to connect every node
+- Union-find with path compression and rank
+- Python / Java: `heapq` / `PriorityQueue`
+
+**Step 2: Implement**
+
+- [ ] Union-find: find, union, path compression, rank
+- [ ] Dijkstra with a heap: no negative edges
+- [ ] Bellman-Ford: handles negative edges, finds negative cycles
+- [ ] Floyd-Warshall: every pair, O(V³)
+- [ ] Kruskal's MST: sort the edges, then union-find
+- [ ] Prim's MST: grow one tree with a heap
+
+**Step 3: LeetCode**
+
+- [ ] [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) · Medium
+- [ ] [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) · Medium
+- [ ] [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) · Medium
+- [ ] [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) · Medium
+- [ ] [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) · Medium
+
+Extras for bonus points:
+
+- [ ] [1631. Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) · Medium
+- [ ] [778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) · Hard
+
+### 15. Greedy & Intervals
+
+**Step 1: Learn**
+
+- When the best local choice is safe
+- Sorting intervals by start or by end
+- Python / Java: Sorting with a key / `Comparator`
+
+**Step 2: Implement**
+
+- [ ] Activity selection
+- [ ] Fractional knapsack
+- [ ] Huffman coding (optional)
+
+**Step 3: LeetCode**
+
+- [ ] [455. Assign Cookies](https://leetcode.com/problems/assign-cookies/) · Easy
+- [ ] [55. Jump Game](https://leetcode.com/problems/jump-game/) · Medium
+- [ ] [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) · Medium
+- [ ] [134. Gas Station](https://leetcode.com/problems/gas-station/) · Medium
+- [ ] [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) · Medium
+- [ ] [763. Partition Labels](https://leetcode.com/problems/partition-labels/) · Medium
+
+Extras for bonus points:
+
+- [ ] [57. Insert Interval](https://leetcode.com/problems/insert-interval/) · Medium
+- [ ] [135. Candy](https://leetcode.com/problems/candy/) · Hard
+
+### 16. Dynamic Programming
+
+**Step 1: Learn**
+
+- State, transition, base case
+- Memoization (top-down) vs table (bottom-up)
+- Cutting the table down to save memory
+- Python / Java: `@cache` / memo array
+
+**Step 2: Implement**
+
+- [ ] Fibonacci three ways: memo, table, two variables
+- [ ] 0/1 knapsack
+- [ ] Coin change (unbounded knapsack)
+- [ ] Longest common subsequence
+- [ ] Longest increasing subsequence: O(n²), then O(n log n)
+- [ ] Edit distance
+
+**Step 3: LeetCode**
+
+- [ ] [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) · Easy
+- [ ] [198. House Robber](https://leetcode.com/problems/house-robber/) · Medium
+- [ ] [322. Coin Change](https://leetcode.com/problems/coin-change/) · Medium
+- [ ] [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) · Medium
+- [ ] [62. Unique Paths](https://leetcode.com/problems/unique-paths/) · Medium
+- [ ] [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) · Medium
+- [ ] [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) · Medium
+- [ ] [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) · Medium
+- [ ] [72. Edit Distance](https://leetcode.com/problems/edit-distance/) · Medium
+
+Extras for bonus points:
+
+- [ ] [139. Word Break](https://leetcode.com/problems/word-break/) · Medium
+- [ ] [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) · Hard
+- [ ] [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) · Hard
+
+### 17. Tries
+
+**Step 1: Learn**
+
+- Prefix tree: one node per letter
+- Trie vs hash map for words
+- Python / Java: `dict` children / `TrieNode[26]`
+
+**Step 2: Implement**
+
+- [ ] Trie: insert, search, startsWith, delete
+
+**Step 3: LeetCode**
+
+- [ ] [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) · Medium
+- [ ] [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) · Medium
+
+Extras for bonus points:
+
+- [ ] [212. Word Search II](https://leetcode.com/problems/word-search-ii/) · Hard
+
+### 18. Bits & Math
+
+**Step 1: Learn**
+
+- AND, OR, XOR, NOT, shifts
+- Primes, GCD, modulo
+- Python / Java: `^ & << >>` in both languages
+
+**Step 2: Implement**
+
+- [ ] Get, set, clear and toggle a bit; count set bits; power of two
+- [ ] GCD, LCM and the sieve of Eratosthenes
+
+**Step 3: LeetCode**
+
+- [ ] [136. Single Number](https://leetcode.com/problems/single-number/) · Easy
+- [ ] [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) · Easy
+- [ ] [268. Missing Number](https://leetcode.com/problems/missing-number/) · Easy
+- [ ] [204. Count Primes](https://leetcode.com/problems/count-primes/) · Medium
+
+Extras for bonus points:
+
+- [ ] [338. Counting Bits](https://leetcode.com/problems/counting-bits/) · Easy
+- [ ] [371. Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) · Medium
+- [ ] [201. Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) · Medium
+
+### 19. Advanced: String Matching & Range Queries
+
+**Step 1: Learn**
+
+- Finding a pattern without starting over
+- Answering range queries while the values change
+- Python / Java: `str.find` / `String.indexOf`, to check your answers
+
+**Step 2: Implement**
+
+- [ ] KMP: build the prefix table, then search
+- [ ] Rabin-Karp with a rolling hash
+- [ ] Segment tree: build, query, update
+- [ ] Fenwick tree (binary indexed tree) (optional)
+
+**Step 3: LeetCode**
+
+- [ ] [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) · Easy
+- [ ] [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) · Medium
+- [ ] [307. Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) · Medium
+
+Extras for bonus points:
+
+- [ ] [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) · Medium
+- [ ] [214. Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) · Hard
