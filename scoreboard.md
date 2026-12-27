@@ -13,11 +13,11 @@ Write points as daily + extras, for example `5+2`. A missed day is `-5` and a fr
 
 | Day | Step | Task | Points |
 | --- | --- | --- | --- |
-| Mon 28 | Implement | Strings without built-ins: reverse, palindrome check, anagram check | |
-| Tue 29 | LeetCode | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | |
-| Wed 30 | LeetCode | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | |
-| Thu 31 | LeetCode | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | |
-| Fri 1 | LeetCode | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | |
-| Sat 2 | LeetCode | [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | |
-| Sun 3 | Review | Redo one problem from memory, total the points, plan week 2 | |
+| Mon 28 | Learn/Implement | Learn All Topics of Array + Implement Dynamic array part 1 | |
+| Tue 29 | Implement/Leetcode | Implement Dynamic Array part 2 & matrix + 1929  | |
+| Wed 30 | LeetCode | 1480, 48 | |
+| Thu 31 | LeetCode | 283, 54 | |
+| Fri 1 | LeetCode | 121, 53 | |
+| Sat 2 | LeetCode/Learn | 238 + Learn ALl topics of Recursion | |
+| Sun 3 | Review | total the points, plan week 2 | |
 | **Total** | | | |
