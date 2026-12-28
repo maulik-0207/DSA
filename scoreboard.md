@@ -13,7 +13,7 @@ Write points as daily + extras, for example `5+2`. A missed day is `-5` and a fr
 
 | Day | Step | Task | Points |
 | --- | --- | --- | --- |
-| Mon 28 | Learn/Implement | Learn All Topics of Array + Implement Dynamic array part 1 | |
+| Mon 28 | Learn/Implement | Learn All Topics of Array + Implement Dynamic array part 1 | +5 |
 | Tue 29 | Implement/Leetcode | Implement Dynamic Array part 2 & matrix + 1929  | |
 | Wed 30 | LeetCode | 1480, 48 | |
 | Thu 31 | LeetCode | 283, 54 | |
