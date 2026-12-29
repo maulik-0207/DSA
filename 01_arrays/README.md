@@ -102,6 +102,10 @@ Fill this in with your own words. Copy this page into the next topic's folder an
 - get() and set() allow negative indexes, so put one more condition of `index < 0`
 - If intial capacity set to 0 then it never resized, so handle it during resizing by `self.size = max(1, self.size * 2)`
 
+
+- `self._matrix = [[0] * cols] * rows`: * rows duplicates references to the same inner list, not independent inner lists.
+- Although it looks correct, internally both rows reference the same list.
+
 ## Resources
 
 -
