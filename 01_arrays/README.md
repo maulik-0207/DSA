@@ -108,4 +108,4 @@ Fill this in with your own words. Copy this page into the next topic's folder an
 
 ## Resources
 
--
+- Rotate 90 degree in place: https://www.youtube.com/watch?v=Z0R2u6gd3GU
